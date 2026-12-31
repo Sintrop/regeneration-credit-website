@@ -29,6 +29,7 @@ const routes: Route[] = [
   { path: '/map', priority: 0.6, changeFrequency: 'weekly' },
   { path: '/supporters', priority: 0.7, changeFrequency: 'monthly' },
   { path: '/download', priority: 0.7, changeFrequency: 'weekly' },
+  { path: '/contracts', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/faq', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/network', priority: 0.6, changeFrequency: 'monthly' },
   {
@@ -37,7 +38,7 @@ const routes: Route[] = [
     changeFrequency: 'yearly',
   },
   {
-    path: '/desktop-apps/privacy-policy',
+    path: '/privacy-policy',
     priority: 0.3,
     changeFrequency: 'yearly',
   },

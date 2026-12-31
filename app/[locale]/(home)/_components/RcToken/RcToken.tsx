@@ -7,6 +7,7 @@ import { StatCard } from "./StatCard";
 import { rcService } from "@/domain/RegenerationCredit/rcService";
 import { rcImpactService } from "@/domain/RegenerationCreditImpact/rcImpactService";
 import { inspectionService } from "@/domain/Inspection/inspectionService";
+import { CONTRACTS } from "@/lib/contracts";
 
 interface Props {
   t: TType;
@@ -108,8 +109,14 @@ export async function RcToken({ t }: Props) {
                   {t("accessTheToken")}
                 </span>
                 <span className="text-xs text-ink-soft break-all">
-                  {process.env.NEXT_PUBLIC_RCTOKEN_ADDRESS}
+                  {CONTRACTS.RegenerationCredit}
                 </span>
+                <Link
+                  href="/contracts"
+                  className="mt-1 text-xs font-semibold text-brand-deep hover:underline"
+                >
+                  {t("allContracts")}
+                </Link>
               </div>
             </div>
             <AddTokenToMetamask />

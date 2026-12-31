@@ -1,9 +1,10 @@
 import Web3 from "web3"
 import ResearcherRulesJson from "./ResearcherRules.json"
 import { ResearcherContractProps, ResearchContractProps } from "./types";
+import { CONTRACTS } from "@/lib/contracts";
 
 const provider = new Web3(process.env.NEXT_PUBLIC_RPC_URL)
-const contract = new provider.eth.Contract(ResearcherRulesJson.abi, process.env.NEXT_PUBLIC_RESEARCHER_ADDRESS)
+const contract = new provider.eth.Contract(ResearcherRulesJson.abi, CONTRACTS.ResearcherRules)
 
 async function getResearcher({ address }: { address: string }): Promise<ResearcherContractProps> {
   const response = await contract.methods.getResearcher(address).call() as ResearcherContractProps;

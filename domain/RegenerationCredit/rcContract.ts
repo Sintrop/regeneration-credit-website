@@ -1,8 +1,9 @@
 import Web3 from "web3"
 import RegenerationCreditJson from "./RegenerationCredit.json"
+import { CONTRACTS } from "@/lib/contracts"
 
 const provider = new Web3(process.env.NEXT_PUBLIC_RPC_URL)
-const contract = new provider.eth.Contract(RegenerationCreditJson.abi, process.env.NEXT_PUBLIC_RCTOKEN_ADDRESS)
+const contract = new provider.eth.Contract(RegenerationCreditJson.abi, CONTRACTS.RegenerationCredit)
 
 async function totalSupply(): Promise<number> {
   try {

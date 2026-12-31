@@ -1,0 +1,105 @@
+{
+  "regenerationCredit": "Regeneration Credit",
+  "home": "Home",
+  "resources": "Resources",
+  "network": "Network",
+  "app": "App",
+  "getStarted": "Get started",
+  "faq": "FAQ",
+  "publications": "Publications",
+  "supporters": "Supporters",
+  "communityNav": "Community",
+  "tokenomics": "Tokenomics",
+  "seo-title": "Privacy policy - Regeneration Credit",
+  "seo-description": "The Regeneration Credit has no company behind it, no private database and no data collection. See what becomes public on the blockchain.",
+  "title": "Privacy policy",
+  "lead": "It applies to the Regeneration Credit: this website, the mobile app and the Regeneration Credit desktop app (RC Core).",
+  "updated": "Last updated: December 31, 2026",
+  "summaryTitle": "Summary",
+  "summary": [
+    "There is no company behind the Regeneration Credit. It is a decentralized, open source project maintained by people.",
+    "There is no private database. The system runs only on the blockchain, the smart contracts and IPFS, which are public.",
+    "We do not collect personal data. There is no server account, advertising, tracking or analytics tool.",
+    "What you record on the blockchain is public and permanent. Only you decide what to record."
+  ],
+  "sections": [
+    {
+      "title": "What you make public",
+      "paragraphs": [
+        "Taking part in the system means recording information on a public blockchain, the Sintrop Impact Blockchain. This only happens when you sign a transaction in your wallet. Depending on your role, the following becomes public:"
+      ],
+      "items": [
+        "your wallet address and your transactions;",
+        "the name and photo provided at registration;",
+        "for regenerators, the project description and the coordinates of the regeneration area;",
+        "inspections, research, reports, contributions, votes, delations and certificates;",
+        "the photos and files you publish, stored on IPFS, a public file network."
+      ],
+      "note": "Anyone can see this data, and nobody can change or delete it, not even the people who develop the project. Only publish what you accept to make public."
+    },
+    {
+      "title": "What stays only on your device",
+      "paragraphs": [
+        "The apps keep on the device itself your settings, such as the language and the connection addresses, and work you have not published yet, such as an inspection draft. This data is yours and is not sent to us.",
+        "This website only stores a cookie with the chosen language."
+      ]
+    },
+    {
+      "title": "Wallet and keys",
+      "paragraphs": [
+        "We never have access to your private keys or recovery words, and we never ask for them. The apps connect to MetaMask and, in compatible versions of RC Core, to a OneKey hardware wallet. They only receive your public address, and every transaction must be approved by you.",
+        "In versions of the mobile app with a built-in wallet, the keys are created and kept only on your phone, in the system's secure storage. If you lose the device and the recovery words, nobody can recover the wallet."
+      ]
+    },
+    {
+      "title": "Camera, photos and location",
+      "paragraphs": [
+        "The apps only use these features with your permission: the camera and photos for the registration picture, and the location to help regenerators mark their area. Nothing is sent before you confirm the publication. You can revoke the permissions in the device settings."
+      ]
+    },
+    {
+      "title": "Services accessed",
+      "paragraphs": [
+        "To work, the website and the apps connect to the services below. As with any internet connection, each service receives the device's IP address and the content of the request, and follows its own privacy policy:"
+      ],
+      "items": [
+        "Sintrop Impact Blockchain nodes, to read the network and send transactions;",
+        "IPFS nodes, to read and publish files;",
+        "MetaMask, when you connect that wallet;",
+        "map and satellite imagery providers, such as Esri, EOX and Mapbox, to show the areas;",
+        "public satellite data sources, when you use a satellite evaluation method;",
+        "GitHub, to show and download the app versions;",
+        "the hosting of this website and the app stores."
+      ],
+      "note": "The blockchain and IPFS addresses can be changed in the RC Core settings."
+    },
+    {
+      "title": "Your rights",
+      "paragraphs": [
+        "Since we do not collect or store personal data, we hold no data of yours to access, correct, sell or delete. Blockchain and IPFS records do not belong to a company and cannot be removed, even on request. You can stop using the apps and uninstall them at any time, which deletes the local settings."
+      ]
+    },
+    {
+      "title": "Children",
+      "paragraphs": [
+        "The website and the apps are not intended for people under 18. Do not publish data or photos of children."
+      ]
+    },
+    {
+      "title": "Open source and changes",
+      "paragraphs": [
+        "The code of the contracts and the apps is public, and anyone can check what is written here. This policy may be updated, and the date at the top shows the last change."
+      ]
+    }
+  ],
+  "contactTitle": "Contact",
+  "contact": "Questions about this policy can be sent to the people who maintain the project through the issues page on GitHub. It is a public channel: do not post personal data or sensitive information there.",
+  "downloadAppNav": "Get the app",
+  "contracts": "Contracts",
+  "privacyPolicy": "Privacy policy",
+  "footerParticipate": "Take part",
+  "footerLearn": "Learn",
+  "footerVerify": "Verify",
+  "footerUsersPortal": "Users portal",
+  "projectNote": "A decentralized, open source project maintained by people. No company behind it and no private database."
+}

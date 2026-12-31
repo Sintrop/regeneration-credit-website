@@ -1,4 +1,5 @@
 import { TType } from "@/types/t";
+import { whitepaperUrl } from "@/lib/documents";
 import Link from "next/link";
 import { FiArrowRight, FiDownload } from "react-icons/fi";
 
@@ -7,9 +8,6 @@ interface Props {
   locale: string;
 }
 export function Hero({ t, locale }: Props) {
-  const whitepaperFileName =
-    locale === "pt" ? "credito-de-regeneracao.pdf" : "regeneration-credit.pdf";
-
   return (
     <section className="container mx-auto px-5 lg:px-20 pt-8 pb-20 lg:pt-16 lg:pb-32">
       <div className="max-w-3xl">
@@ -23,7 +21,7 @@ export function Hero({ t, locale }: Props) {
 
         <div className="mt-9 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:gap-4">
           <Link
-            href={`https://regenerationcredit.org/assets/${whitepaperFileName}`}
+            href={whitepaperUrl(locale)}
             className="group inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 h-12 font-semibold text-brand-forest transition-colors hover:bg-brand-tint"
             target="_blank"
             rel="noopener noreferrer"

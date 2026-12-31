@@ -1,0 +1,105 @@
+{
+  "regenerationCredit": "Crédito de Regeneração",
+  "home": "Início",
+  "resources": "Recursos",
+  "network": "Rede",
+  "app": "App",
+  "getStarted": "Vamos começar",
+  "faq": "FAQ",
+  "publications": "Publicações",
+  "supporters": "Apoiadores",
+  "communityNav": "Comunidade",
+  "tokenomics": "Tokenomics",
+  "seo-title": "Política de privacidade - Crédito de Regeneração",
+  "seo-description": "O Crédito de Regeneração não tem empresa por trás, banco de dados privado nem coleta de dados. Entenda o que fica público na blockchain.",
+  "title": "Política de privacidade",
+  "lead": "Vale para o Crédito de Regeneração: este site, o aplicativo móvel e o aplicativo de computador Regeneration Credit (RC Core).",
+  "updated": "Última atualização: 31 de dezembro de 2026",
+  "summaryTitle": "Resumo",
+  "summary": [
+    "Não há empresa por trás do Crédito de Regeneração. É um projeto descentralizado e de código aberto, mantido por pessoas.",
+    "Não há banco de dados privado. O sistema funciona só com a blockchain, os contratos inteligentes e o IPFS, que são públicos.",
+    "Não coletamos dados pessoais. Não há conta em servidor, publicidade, rastreamento nem ferramentas de análise.",
+    "O que você registra na blockchain é público e permanente. Só você decide o que registrar."
+  ],
+  "sections": [
+    {
+      "title": "O que você torna público",
+      "paragraphs": [
+        "Participar do sistema significa registrar informações em uma blockchain pública, a Sintrop Impact Blockchain. Isso só acontece quando você assina uma transação na sua carteira. Conforme o seu papel, ficam públicos:"
+      ],
+      "items": [
+        "o endereço da sua carteira e as suas transações;",
+        "o nome e a foto informados no cadastro;",
+        "no caso dos regeneradores, a descrição do projeto e as coordenadas da área de regeneração;",
+        "inspeções, pesquisas, relatórios, contribuições, votos, denúncias e certificados;",
+        "as fotos e os arquivos que você publica, guardados no IPFS, uma rede pública de arquivos."
+      ],
+      "note": "Qualquer pessoa pode ver esses dados, e ninguém pode alterá-los ou apagá-los, nem quem desenvolve o projeto. Publique apenas o que você aceita tornar público."
+    },
+    {
+      "title": "O que fica só no seu aparelho",
+      "paragraphs": [
+        "Os aplicativos guardam no próprio aparelho as suas configurações, como o idioma e os endereços de conexão, e os trabalhos ainda não publicados, como o rascunho de uma inspeção. Esses dados são seus e não são enviados a nós.",
+        "Este site guarda apenas um cookie com o idioma escolhido."
+      ]
+    },
+    {
+      "title": "Carteira e chaves",
+      "paragraphs": [
+        "Nunca temos acesso às suas chaves privadas nem às suas palavras de recuperação, e nunca as pedimos. Os aplicativos se conectam à MetaMask e, nas versões compatíveis do RC Core, a uma carteira física OneKey. Eles recebem apenas o seu endereço público, e cada transação precisa ser aprovada por você.",
+        "Nas versões do aplicativo móvel com carteira própria, as chaves são criadas e guardadas somente no seu celular, no armazenamento seguro do sistema. Se você perder o aparelho e as palavras de recuperação, ninguém consegue recuperar a carteira."
+      ]
+    },
+    {
+      "title": "Câmera, fotos e localização",
+      "paragraphs": [
+        "Os aplicativos só usam esses recursos com a sua permissão: a câmera e as fotos para a imagem do cadastro, e a localização para ajudar o regenerador a marcar a sua área. Nada é enviado antes de você confirmar a publicação. Você pode retirar as permissões nas configurações do aparelho."
+      ]
+    },
+    {
+      "title": "Serviços acessados",
+      "paragraphs": [
+        "Para funcionar, o site e os aplicativos se conectam aos serviços abaixo. Como em qualquer conexão com a internet, cada serviço recebe o endereço IP do aparelho e o conteúdo do pedido, e segue a própria política de privacidade:"
+      ],
+      "items": [
+        "nós da Sintrop Impact Blockchain, para ler a rede e enviar transações;",
+        "nós do IPFS, para ler e publicar arquivos;",
+        "MetaMask, quando você conecta essa carteira;",
+        "provedores de mapas e imagens de satélite, como Esri, EOX e Mapbox, para mostrar as áreas;",
+        "fontes públicas de dados de satélite, quando você usa um método de avaliação por satélite;",
+        "GitHub, para mostrar e baixar as versões dos aplicativos;",
+        "a hospedagem deste site e as lojas de aplicativos."
+      ],
+      "note": "Os endereços da blockchain e do IPFS podem ser trocados nas configurações do RC Core."
+    },
+    {
+      "title": "Seus direitos",
+      "paragraphs": [
+        "Como não coletamos nem guardamos dados pessoais, não temos dados seus para acessar, corrigir, vender ou excluir. Os registros da blockchain e do IPFS não pertencem a uma empresa e não podem ser removidos, mesmo a pedido. Você pode parar de usar os aplicativos e desinstalá-los a qualquer momento, o que apaga as configurações locais."
+      ]
+    },
+    {
+      "title": "Crianças",
+      "paragraphs": [
+        "O site e os aplicativos não são destinados a menores de 18 anos. Não publique dados nem fotos de crianças."
+      ]
+    },
+    {
+      "title": "Código aberto e alterações",
+      "paragraphs": [
+        "O código dos contratos e dos aplicativos é público, e qualquer pessoa pode conferir o que está escrito aqui. Esta política pode ser atualizada, e a data no topo indica a última alteração."
+      ]
+    }
+  ],
+  "contactTitle": "Contato",
+  "contact": "Dúvidas sobre esta política podem ser enviadas às pessoas que mantêm o projeto pela página de issues no GitHub. É um canal público: não publique nele dados pessoais ou informações sensíveis.",
+  "downloadAppNav": "Baixar o app",
+  "contracts": "Contratos",
+  "privacyPolicy": "Política de privacidade",
+  "footerParticipate": "Participar",
+  "footerLearn": "Entender",
+  "footerVerify": "Verificar",
+  "footerUsersPortal": "Portal dos usuários",
+  "projectNote": "Projeto descentralizado e de código aberto, mantido por pessoas. Sem empresa por trás e sem banco de dados privado."
+}
