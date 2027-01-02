@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { useTranslation } from "react-i18next";
+import { CONTRACTS } from "@/lib/contracts";
 
 export function AddTokenToMetamask() {
   const { t } = useTranslation();
@@ -20,7 +21,7 @@ export function AddTokenToMetamask() {
       params: {
         type: "ERC20",
         options: {
-          address: process.env.NEXT_PUBLIC_RCTOKEN_ADDRESS,
+          address: CONTRACTS.RegenerationCredit,
           symbol: process.env.NEXT_PUBLIC_RCTOKEN_SYMBOL,
           decimals: 18,
           image: process.env.NEXT_PUBLIC_RCTOKEN_IMAGE_URL,

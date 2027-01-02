@@ -14,9 +14,6 @@ type Props = {
   params: Promise<{ locale: string }>;
 };
 
-const full = (n: number) => Intl.NumberFormat("en-US").format(Math.round(n));
-const compact = (n: number) =>
-  Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 2 }).format(n);
 const pct = (n: number, base = TOTAL_SUPPLY) =>
   base > 0 ? (n / base) * 100 : 0;
 const pct1 = (n: number, base = TOTAL_SUPPLY) => `${pct(n, base).toFixed(1)}%`;
@@ -54,6 +51,15 @@ function Stat({ label, value }: { label: string; value: string }) {
 export default async function TokenomicsPage({ params }: Props) {
   const { locale } = await params;
   const { t, resources } = await initTranslations(locale, i18nNamespaces);
+
+  const numberLocale = locale === "pt" ? "pt-BR" : "en-US";
+  const full = (n: number) =>
+    Intl.NumberFormat(numberLocale).format(Math.round(n));
+  const compact = (n: number) =>
+    Intl.NumberFormat(numberLocale, {
+      notation: "compact",
+      maximumFractionDigits: 2,
+    }).format(n);
 
   const data = await getTokenomics();
   const distributedPct = pct(data.distributed);

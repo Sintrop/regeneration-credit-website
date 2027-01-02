@@ -1,10 +1,11 @@
 import Web3 from "web3";
 import RegenerationCreditImpactJson from "./RegenerationCreditImpact.json";
+import { CONTRACTS } from "@/lib/contracts";
 
 const provider = new Web3(process.env.NEXT_PUBLIC_RPC_URL);
 const contract = new provider.eth.Contract(
   RegenerationCreditImpactJson.abi,
-  process.env.NEXT_PUBLIC_RCIMPACT_ADDRESS
+  CONTRACTS.RegenerationCreditImpact
 );
 
 const WEI = 10 ** 18;

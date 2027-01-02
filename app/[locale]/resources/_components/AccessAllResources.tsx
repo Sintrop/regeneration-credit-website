@@ -1,4 +1,11 @@
 import { TType } from "@/types/t";
+import {
+  AUDIT_URL,
+  REPOSITORY_URL,
+  v2ReportUrl,
+  whitepaperUrl,
+  whitepaperV1Url,
+} from "@/lib/documents";
 import Link from "next/link";
 import { FiArrowUpRight } from "react-icons/fi";
 
@@ -7,26 +14,44 @@ interface Props {
   locale: string;
 }
 export function AccessAllResources({ t, locale }: Props) {
-  const whitepaperFileName =
-    locale === "pt" ? "credito-de-regeneracao.pdf" : "regeneration-credit.pdf";
-
-  const items = [
+  const documents = [
     {
       title: t("whitepaper"),
       description: t("descPaper"),
-      href: `https://regenerationcredit.org/assets/${whitepaperFileName}`,
+      href: whitepaperUrl(locale),
       external: true,
     },
     {
-      title: t("documentation"),
-      description: t("descDocs"),
-      href: "https://docs.regenerationcredit.org",
+      title: t("v2Report"),
+      description: t("descV2Report"),
+      href: v2ReportUrl(locale),
       external: true,
     },
     {
-      title: t("sourceCode"),
-      description: t("descGithub"),
-      href: "https://github.com/Sintrop/core-contracts",
+      title: t("audit"),
+      description: t("descAudit"),
+      href: AUDIT_URL,
+      external: true,
+    },
+    {
+      title: t("publications"),
+      description: t("descPublications"),
+      href: "/publications",
+      external: false,
+    },
+  ];
+
+  const tools = [
+    {
+      title: t("contracts"),
+      description: t("descContracts"),
+      href: "/contracts",
+      external: false,
+    },
+    {
+      title: t("usersPortal"),
+      description: t("descUsers"),
+      href: "https://users.regenerationcredit.org",
       external: true,
     },
     {
@@ -36,16 +61,16 @@ export function AccessAllResources({ t, locale }: Props) {
       external: true,
     },
     {
-      title: t("usersPortal"),
-      description: t("descUsers"),
-      href: "https://users.regenerationcredit.org",
+      title: t("sourceCode"),
+      description: t("descGithub"),
+      href: REPOSITORY_URL,
       external: true,
     },
     {
-      title: t("publications"),
-      description: t("descPublications"),
-      href: "/publications",
-      external: false,
+      title: t("documentation"),
+      description: t("descDocs"),
+      href: "https://docs.regenerationcredit.org",
+      external: true,
     },
     {
       title: t("downloadApps"),
@@ -55,9 +80,51 @@ export function AccessAllResources({ t, locale }: Props) {
     },
   ];
 
+  const archive = [
+    {
+      title: t("whitepaperV1"),
+      description: t("descPaperV1"),
+      href: whitepaperV1Url(locale),
+      external: true,
+    },
+  ];
+
+  return (
+    <div className="flex flex-col gap-14">
+      <ResourceGroup title={t("groupDocuments")} items={documents} />
+      <ResourceGroup title={t("groupTools")} items={tools} />
+      <ResourceGroup
+        title={t("groupArchive")}
+        description={t("groupArchiveLead")}
+        items={archive}
+      />
+    </div>
+  );
+}
+
+interface Resource {
+  title: string;
+  description: string;
+  href: string;
+  external: boolean;
+}
+
+function ResourceGroup({
+  title,
+  description,
+  items,
+}: {
+  title: string;
+  description?: string;
+  items: Resource[];
+}) {
   return (
     <section>
-      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <h2 className="text-2xl md:text-3xl">{title}</h2>
+      {description && (
+        <p className="mt-3 text-ink-soft max-w-2xl">{description}</p>
+      )}
+      <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {items.map((item) => (
           <Link
             key={item.title}

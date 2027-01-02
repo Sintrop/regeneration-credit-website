@@ -4,6 +4,7 @@ import Link from "next/link";
 import TranslationsProvider from "@/components/TranslationsProvider";
 import initTranslations from "@/app/i18n";
 import { OG_IMAGE, localizedAlternates, localizedUrl } from "@/lib/metadata";
+import { whitepaperUrl } from "@/lib/documents";
 import { Header } from "@/components/Header/Header";
 import { Footer } from "@/components/Footer/Footer";
 import CertificateImage from "@/public/assets/img/supporter-certificate-1.png";
@@ -42,15 +43,12 @@ export default async function Supporters({ params }: Props) {
   const { locale } = await params;
   const { t, resources } = await initTranslations(locale, i18nNamespaces);
 
-  const whitepaper =
-    locale === "pt" ? "credito-de-regeneracao.pdf" : "regeneration-credit.pdf";
-
   const steps = t("steps", { returnObjects: true }) as Step[];
 
   const links = [
     {
       label: t("readWhitepaper"),
-      href: `https://regenerationcredit.org/assets/${whitepaper}`,
+      href: whitepaperUrl(locale),
       external: true,
     },
     { label: t("getTheApp"), href: "/download", external: false },

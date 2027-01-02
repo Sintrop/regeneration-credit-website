@@ -1,9 +1,10 @@
 import Web3 from "web3"
 import DeveloperRulesJson from "./DeveloperRules.json"
 import { DeveloperContractProps, ReportContractProps } from "./types";
+import { CONTRACTS } from "@/lib/contracts";
 
 const provider = new Web3(process.env.NEXT_PUBLIC_RPC_URL)
-const contract = new provider.eth.Contract(DeveloperRulesJson.abi, process.env.NEXT_PUBLIC_DEVELOPER_ADDRESS)
+const contract = new provider.eth.Contract(DeveloperRulesJson.abi, CONTRACTS.DeveloperRules)
 
 async function getDeveloper({ address }: { address: string }): Promise<DeveloperContractProps> {
   const response = await contract.methods.getDeveloper(address).call() as DeveloperContractProps;

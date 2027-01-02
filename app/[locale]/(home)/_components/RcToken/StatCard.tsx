@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useTranslation } from "react-i18next";
 
 interface Props {
   label: string;
@@ -11,6 +12,7 @@ interface Props {
 }
 
 export function StatCard({ label, value, unit, decimals = 0, hint }: Props) {
+  const { i18n } = useTranslation();
   const [displayValue, setDisplayValue] = useState(0);
   const cardRef = useRef<HTMLDivElement>(null);
 
@@ -47,7 +49,7 @@ export function StatCard({ label, value, unit, decimals = 0, hint }: Props) {
     return () => observer.disconnect();
   }, [value]);
 
-  const formatted = Intl.NumberFormat("en-US", {
+  const formatted = Intl.NumberFormat(i18n.language === "pt" ? "pt-BR" : "en-US", {
     maximumFractionDigits: decimals,
   }).format(displayValue);
 
@@ -56,7 +58,7 @@ export function StatCard({ label, value, unit, decimals = 0, hint }: Props) {
       ref={cardRef}
       className="rounded-2xl border border-line bg-surface p-5 flex flex-col gap-1"
     >
-      <span className="font-anta text-2xl md:text-[1.75rem] text-brand-deep tabular-nums">
+      <span className="font-anta text-xl sm:text-2xl text-brand-deep tabular-nums">
         {formatted}
         {unit && <span className="text-base text-ink-soft"> {unit}</span>}
       </span>

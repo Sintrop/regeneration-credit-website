@@ -3,6 +3,7 @@ import Image from "next/image";
 import ImageRc from "@/public/assets/img/rc.png";
 import { TType } from "@/types/t";
 import { Sheet, SheetTrigger } from "@/components/ui/sheet";
+import { LanguageToggle } from "@/components/LanguageToggle";
 import { NavMenuMobile } from "./components/NavMenuMobile";
 import { HiOutlineBars3BottomRight } from "react-icons/hi2";
 
@@ -11,13 +12,11 @@ interface Props {
 }
 export async function Header({ t }: Props) {
   const links = [
-    { href: "/download", label: t("app") },
-    { href: "/network", label: t("network") },
-    { href: "/tokenomics", label: t("tokenomics") },
-    { href: "/resources", label: t("resources") },
-    { href: "/publications", label: t("publications") },
     { href: "/community", label: t("communityNav") },
     { href: "/supporters", label: t("supporters") },
+    { href: "/tokenomics", label: t("tokenomics") },
+    { href: "/resources", label: t("resources") },
+    { href: "/network", label: t("network") },
     { href: "/faq", label: t("faq") },
   ];
 
@@ -46,6 +45,15 @@ export async function Header({ t }: Props) {
             {link.label}
           </Link>
         ))}
+
+        <LanguageToggle className="text-white" />
+
+        <Link
+          href="/download"
+          className="rounded-full bg-white px-4 py-2 text-sm font-semibold whitespace-nowrap text-brand-forest transition-colors hover:bg-brand-tint"
+        >
+          {t("downloadAppNav")}
+        </Link>
       </nav>
 
       <div className="lg:hidden">

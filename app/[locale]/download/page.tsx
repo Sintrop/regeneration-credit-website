@@ -1,14 +1,25 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import TranslationsProvider from "@/components/TranslationsProvider";
 import initTranslations from "@/app/i18n";
 import { OG_IMAGE, localizedAlternates, localizedUrl } from "@/lib/metadata";
-import { Header } from "@/components/Header/Header";
+import { PageHero } from "@/components/PageHero/PageHero";
 import { Footer } from "@/components/Footer/Footer";
 import { AppStoreLinks } from "@/components/AppStoreLinks/AppStoreLinks";
 import { getReleasesFromGitHub } from "@/services/github";
-import { ReleaseItem } from "../resources/_components/ReleaseItem/ReleaseItem";
+import { DownloadCard } from "./_components/DownloadCard";
 
 const i18nNamespaces = ["download"];
+
+const RC_CORE = "Sintrop/regeneration-credit-core";
+const RC_MOBILE = "Sintrop/regeneration-credit-mobile";
+const SINTROPIA = "Sintrop/Sintropia-method";
+
+async function latestRelease(repository: string) {
+  const [username, repo] = repository.split("/");
+  const releases = await getReleasesFromGitHub({ username, repo });
+  return releases.find((release) => !release.draft && !release.prerelease);
+}
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -39,17 +50,9 @@ export default async function Download({ params }: Props) {
   const { locale } = await params;
   const { t, resources } = await initTranslations(locale, i18nNamespaces);
 
-  const [releasesRcCore, releasesRcMobile, releasesSintropia] = await Promise.all([
-    getReleasesFromGitHub({ repo: "regeneration-credit-core", username: "sintrop" }),
-    getReleasesFromGitHub({ repo: "regeneration-credit-mobile", username: "sintrop" }),
-    getReleasesFromGitHub({ repo: "sintropia-method", username: "sintrop" }),
-  ]);
-
-  const streams = [
-    { name: "Regeneration Credit Core", releases: releasesRcCore, apk: false },
-    { name: `${t("regenerationCredit")} (Mobile)`, releases: releasesRcMobile, apk: true },
-    { name: "Sintropia", releases: releasesSintropia, apk: true },
-  ];
+  const [rcCore, rcMobile, sintropia] = await Promise.all(
+    [RC_CORE, RC_MOBILE, SINTROPIA].map(latestRelease)
+  );
 
   return (
     <TranslationsProvider
@@ -57,53 +60,44 @@ export default async function Download({ params }: Props) {
       locale={locale}
       resources={resources}
     >
-      <div className="bg-hero-forest w-full flex flex-col">
-        <Header t={t} />
+      <PageHero t={t} title={t("downloadTitle")} lead={t("downloadLead")} />
 
-        <section className="container mx-auto px-5 lg:px-20 pt-4 pb-14 lg:pt-10 lg:pb-24">
-          <h1 className="text-white font-semibold text-4xl md:text-5xl">
-            {t("downloadTitle")}
-          </h1>
-          <p className="mt-4 text-white/80 text-lg max-w-2xl">
-            {t("downloadLead")}
-          </p>
-        </section>
-      </div>
+      <main className="container mx-auto px-5 lg:px-20 py-14 lg:py-20 flex flex-col gap-6">
+        <DownloadCard
+          t={t}
+          name={t("mobileName")}
+          description={t("mobileDescription")}
+          repository={RC_MOBILE}
+          release={rcMobile}
+        >
+          <AppStoreLinks />
+        </DownloadCard>
 
-      <main className="container mx-auto px-5 lg:px-20 py-14 lg:py-20 flex flex-col gap-16">
-        <section>
-          <h2 className="text-sm font-semibold uppercase tracking-wide text-ink-soft">
-            {t("appStores")}
-          </h2>
-          <div className="mt-5">
-            <AppStoreLinks />
-          </div>
-        </section>
+        <DownloadCard
+          t={t}
+          name="Regeneration Credit Core"
+          description={t("coreDescription")}
+          repository={RC_CORE}
+          release={rcCore}
+        />
 
-        <section>
-          <h2 className="text-sm font-semibold uppercase tracking-wide text-ink-soft">
-            {t("desktopAndApk")}
-          </h2>
+        <DownloadCard
+          t={t}
+          name={t("sintropiaName")}
+          description={t("sintropiaDescription")}
+          repository={SINTROPIA}
+          release={sintropia}
+        />
 
-          <div className="mt-6 flex flex-col gap-10">
-            {streams.map((stream) => (
-              <div key={stream.name}>
-                <h3 className="text-xl">{stream.name}</h3>
-                <div className="mt-3 flex flex-col gap-4">
-                  {stream.releases.map((release, index) => (
-                    <ReleaseItem
-                      key={index}
-                      t={t}
-                      release={release}
-                      latest={index === 0}
-                      apk={stream.apk}
-                    />
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
+        <p className="mt-6 text-ink-soft">
+          {t("firstTime")}{" "}
+          <Link
+            href="/network"
+            className="font-semibold text-brand-deep hover:underline"
+          >
+            {t("firstTimeLink")}
+          </Link>
+        </p>
       </main>
 
       <Footer t={t} />

@@ -18,5 +18,13 @@
   "score": "Score",
   "emptyState": "Nenhuma área de regeneração disponível no momento.",
   "areasListTitle": "Todas as áreas",
-  "tokenomics": "Tokenomics"
+  "tokenomics": "Tokenomics",
+  "downloadAppNav": "Baixar o app",
+  "contracts": "Contratos",
+  "privacyPolicy": "Política de privacidade",
+  "footerParticipate": "Participar",
+  "footerLearn": "Entender",
+  "footerVerify": "Verificar",
+  "footerUsersPortal": "Portal dos usuários",
+  "projectNote": "Projeto descentralizado e de código aberto, mantido por pessoas. Sem empresa por trás e sem banco de dados privado."
 }

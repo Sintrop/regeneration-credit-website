@@ -1,4 +1,5 @@
 import { TType } from "@/types/t";
+import { AUDIT_URL, REPOSITORY_URL } from "@/lib/documents";
 import Link from "next/link";
 import { FiArrowUpRight, FiDatabase, FiGithub, FiShield } from "react-icons/fi";
 
@@ -13,7 +14,7 @@ export function Technology({ t }: Props) {
       title: t("openSourceTitle"),
       description: t("openSourceDesc"),
       linkLabel: t("viewCode"),
-      href: "https://github.com/Sintrop/core-contracts",
+      href: REPOSITORY_URL,
     },
     {
       icon: FiDatabase,
@@ -27,7 +28,7 @@ export function Technology({ t }: Props) {
       title: t("auditedTitle"),
       description: t("auditedDesc"),
       linkLabel: t("readAudit"),
-      href: "https://github.com/Sintrop/core-contracts/blob/main/audit/NM_0612_REGENERATION_CREDIT_FINAL.pdf",
+      href: AUDIT_URL,
     },
   ];
 

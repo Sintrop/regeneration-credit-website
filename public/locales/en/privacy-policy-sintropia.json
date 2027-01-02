@@ -9,7 +9,7 @@
   "getStarted": "Get started",
   "privacy": {
     "title": "Privacy Policy - Sintropia Method",
-    "updated": "Last updated: June 3, 2025",
+    "updated": "Last updated: December 31, 2026",
     "intro": "This Privacy Policy describes how the \"Sintropia Method\" application (\"the App\") handles your information. Our goal is to be an open-source tool (licensed under GPL-3.0) that is simple and straightforward, designed to assist inspectors in data collection.",
     "commitmentTitle": "Core Commitment",
     "commitment": "The \"Sintropia Method\" App has been developed with a strong focus on your privacy. We do not collect, store, or process any personal information or usage data on private servers, in the cloud, or in any other location external to your device. All data generated during your use of the App is saved exclusively locally, on the user's own mobile phone.",
@@ -31,7 +31,7 @@
     },
     "section2": {
       "title": "2. How is your information shared?",
-      "description": "The App does not share your data with servers, developers, or third parties.",
+      "description": "The \"Sintropia Method\" App does not share your data with servers, developers or third parties. To work, it fetches public data from the internet: regenerators and their areas from the Sintrop blockchain, maps (Esri, EOX and OpenFreeMap) and, in the satellite method, public images (Esri, Microsoft Planetary Computer and Data for Good). As with any connection, these services receive the device's IP address and the region requested. Photos, recorded trees and reports are not sent.",
       "blockchain": "If you choose to use this report on a blockchain, remember that blockchain data is public and immutable. We have no control over this data after submission."
     },
     "section3": {
@@ -41,7 +41,7 @@
     },
     "section4": {
       "title": "4. Data security",
-      "description": "The security of your information depends on your device. The App does not transmit your data, so protection relies on your own security settings."
+      "description": "The security of your information depends on the security of your device. The App does not send your photos, records or reports, so protection against unauthorized access depends on the security settings of your own device."
     },
     "section5": {
       "title": "5. Data retention",
@@ -65,5 +65,13 @@
   "publications": "Publications",
   "supporters": "Supporters",
   "communityNav": "Community",
-  "tokenomics": "Tokenomics"
+  "tokenomics": "Tokenomics",
+  "downloadAppNav": "Get the app",
+  "contracts": "Contracts",
+  "privacyPolicy": "Privacy policy",
+  "footerParticipate": "Take part",
+  "footerLearn": "Learn",
+  "footerVerify": "Verify",
+  "footerUsersPortal": "Users portal",
+  "projectNote": "A decentralized, open source project maintained by people. No company behind it and no private database."
 }

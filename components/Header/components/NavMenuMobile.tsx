@@ -1,5 +1,6 @@
 import { TType } from "@/types/t";
 import { SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
+import { LanguageToggle } from "@/components/LanguageToggle";
 import Image from "next/image";
 import ImageRc from "@/public/assets/img/rc.png";
 import Link from "next/link";
@@ -10,13 +11,12 @@ interface Props {
 export function NavMenuMobile({ t }: Props) {
   const links = [
     { href: "/", label: t("home") },
-    { href: "/download", label: t("app") },
-    { href: "/network", label: t("network") },
+    { href: "/community", label: t("communityNav") },
+    { href: "/supporters", label: t("supporters") },
     { href: "/tokenomics", label: t("tokenomics") },
     { href: "/resources", label: t("resources") },
     { href: "/publications", label: t("publications") },
-    { href: "/community", label: t("communityNav") },
-    { href: "/supporters", label: t("supporters") },
+    { href: "/network", label: t("network") },
     { href: "/faq", label: t("faq") },
   ];
 
@@ -53,8 +53,10 @@ export function NavMenuMobile({ t }: Props) {
         href="/download"
         className="mt-8 inline-flex items-center justify-center rounded-full bg-brand px-7 h-12 font-semibold text-white transition-colors hover:bg-brand-deep"
       >
-        {t("getStarted")}
+        {t("downloadAppNav")}
       </Link>
+
+      <LanguageToggle className="mt-6 text-ink" />
     </SheetContent>
   );
 }

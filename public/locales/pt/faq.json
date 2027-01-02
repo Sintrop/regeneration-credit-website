@@ -16,6 +16,10 @@
       "a": "É um pagamento por serviços ambientais pessoa a pessoa. Quem regenera ecossistemas degradados ganha tokens de Crédito de Regeneração (RC), e o impacto por trás de cada token é verificado por um processo de inspeção descentralizado."
     },
     {
+      "q": "Existe uma empresa por trás do projeto?",
+      "a": "Não. O Crédito de Regeneração é um projeto descentralizado e de código aberto, mantido por pessoas. As regras estão nos contratos inteligentes, e não há banco de dados privado nem coleta de dados pessoais."
+    },
+    {
       "q": "Como alguém ganha Crédito de Regeneração?",
       "a": "Um regenerador registra uma área de regeneração e a gerencia ao longo do tempo. Inspetores visitam a área e registram suas árvores e espécies. Esse impacto verificado é então convertido em RC pelos pools do protocolo."
     },
@@ -44,8 +48,8 @@
       "a": "Abra a página Rede e use o botão \"Adicionar ao MetaMask\", ou adicione manualmente com o ID, RPC e explorador mostrados lá. Você precisa da rede configurada antes de manter ou movimentar o Crédito de Regeneração."
     },
     {
-      "q": "O código é auditado e de código aberto?",
-      "a": "Sim. Os 22 contratos do núcleo foram auditados pela Nethermind Security antes de ir para a mainnet, e cada contrato e interface é público no GitHub."
+      "q": "O código é auditado e aberto?",
+      "a": "Sim. Os 22 contratos do núcleo foram auditados pela Nethermind Security, que também revisou a v2, e cada contrato e interface é público no GitHub."
     },
     {
       "q": "Como o impacto de uma árvore é estimado?",
@@ -57,11 +61,27 @@
     },
     {
       "q": "Onde eu baixo os aplicativos?",
-      "a": "Na página App: os aplicativos mobile na Google Play e na App Store, além do core desktop e das versões em APK."
+      "a": "Na página de aplicativos: o aplicativo móvel na Google Play e na App Store, e o RC Core para Windows, macOS e Linux."
+    },
+    {
+      "q": "O que mudou na v2?",
+      "a": "A missão e os papéis continuam os mesmos, e a oferta máxima segue em 1.310.000.000 RC. A v2 corrigiu problemas encontrados na primeira versão, equilibrou a pontuação de árvores e espécies, abriu mais vagas na comunidade e tornou os votos e os convites mais difíceis de abusar."
+    },
+    {
+      "q": "Eu participava da v1. Preciso me cadastrar de novo?",
+      "a": "Não. Os cadastros, as inspeções, as publicações e os certificados da v1 passaram para a v2, com a mesma carteira. O token tem um novo endereço, que você encontra na página Contratos. O token da v1 deixou de ser usado."
     }
   ],
   "publications": "Publicações",
   "supporters": "Apoiadores",
   "communityNav": "Comunidade",
-  "tokenomics": "Tokenomics"
+  "tokenomics": "Tokenomics",
+  "downloadAppNav": "Baixar o app",
+  "contracts": "Contratos",
+  "privacyPolicy": "Política de privacidade",
+  "footerParticipate": "Participar",
+  "footerLearn": "Entender",
+  "footerVerify": "Verificar",
+  "footerUsersPortal": "Portal dos usuários",
+  "projectNote": "Projeto descentralizado e de código aberto, mantido por pessoas. Sem empresa por trás e sem banco de dados privado."
 }

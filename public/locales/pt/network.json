@@ -25,5 +25,13 @@
   "connectTitle": "Conectando uma carteira",
   "connectLead": "Os aplicativos conectam pelo MetaMask. No navegador, com a extensão do MetaMask, dá pra adicionar a rede em um clique; os aplicativos mobile usam o MetaMask mobile.",
   "metamaskGuide": "Abrir o guia do MetaMask",
-  "metamaskGuideNote": "Um guia da comunidade que ensina a instalar o MetaMask, criar uma conta e conectar."
+  "metamaskGuideNote": "Um guia da comunidade que ensina a instalar o MetaMask, criar uma conta e conectar.",
+  "downloadAppNav": "Baixar o app",
+  "contracts": "Contratos",
+  "privacyPolicy": "Política de privacidade",
+  "footerParticipate": "Participar",
+  "footerLearn": "Entender",
+  "footerVerify": "Verificar",
+  "footerUsersPortal": "Portal dos usuários",
+  "projectNote": "Projeto descentralizado e de código aberto, mantido por pessoas. Sem empresa por trás e sem banco de dados privado."
 }

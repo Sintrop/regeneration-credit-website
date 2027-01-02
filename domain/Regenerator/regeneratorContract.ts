@@ -1,9 +1,10 @@
 import Web3 from "web3"
 import RegeneratorRulesJson from "./RegeneratorRules.json"
 import { RegeneratorContractProps } from "./types";
+import { CONTRACTS } from "@/lib/contracts";
 
 const provider = new Web3(process.env.NEXT_PUBLIC_RPC_URL)
-const contract = new provider.eth.Contract(RegeneratorRulesJson.abi, process.env.NEXT_PUBLIC_REGENERATOR_ADDRESS)
+const contract = new provider.eth.Contract(RegeneratorRulesJson.abi, CONTRACTS.RegeneratorRules)
 
 async function getRegenerator({ address }: { address: string }): Promise<RegeneratorContractProps> {
   const response = await contract.methods.getRegenerator(address).call() as RegeneratorContractProps;

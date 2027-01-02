@@ -6,6 +6,7 @@ import i18nConfig from './i18nConfig';
 // search results don't 404.
 const REDIRECTS = {
   '/tutorials': '/faq',
+  '/desktop-apps/privacy-policy': '/privacy-policy',
 };
 
 export function middleware(request) {

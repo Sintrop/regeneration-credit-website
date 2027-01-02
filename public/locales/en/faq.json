@@ -16,6 +16,10 @@
       "a": "It is a peer-to-peer payment for environmental services. People who regenerate degraded ecosystems earn Regeneration Credit (RC) tokens, and the impact behind each token is verified through a decentralized inspection process."
     },
     {
+      "q": "Is there a company behind the project?",
+      "a": "No. The Regeneration Credit is a decentralized, open source project maintained by people. The rules live in the smart contracts, and there is no private database or personal data collection."
+    },
+    {
       "q": "How does someone earn Regeneration Credit?",
       "a": "A regenerator registers a regeneration area and manages it over time. Inspectors visit the area and record its trees and species. That verified impact is then converted into RC through the protocol's pools."
     },
@@ -45,7 +49,7 @@
     },
     {
       "q": "Is the code audited and open source?",
-      "a": "Yes. The 22 core contracts were audited by Nethermind Security before going to mainnet, and every contract and interface is public on GitHub."
+      "a": "Yes. The 22 core contracts were audited by Nethermind Security, which also reviewed the v2, and every contract and interface is public on GitHub."
     },
     {
       "q": "How is a tree's impact estimated?",
@@ -57,11 +61,27 @@
     },
     {
       "q": "Where do I download the apps?",
-      "a": "On the App page: the mobile apps on the Google Play and App Store, plus the desktop core and APK releases."
+      "a": "On the apps page: the mobile app on Google Play and the App Store, and RC Core for Windows, macOS and Linux."
+    },
+    {
+      "q": "What changed in the v2?",
+      "a": "The mission and the roles are the same, and the maximum supply is still 1,310,000,000 RC. The v2 fixed issues found in the first version, balanced the scoring of trees and species, opened more vacancies in the community and made votes and invitations harder to abuse."
+    },
+    {
+      "q": "I took part in the v1. Do I need to register again?",
+      "a": "No. Registrations, inspections, publications and certificates from the v1 were moved to the v2, with the same wallet. The token has a new address, which you can find on the Contracts page. The v1 token is no longer used."
     }
   ],
   "publications": "Publications",
   "supporters": "Supporters",
   "communityNav": "Community",
-  "tokenomics": "Tokenomics"
+  "tokenomics": "Tokenomics",
+  "downloadAppNav": "Get the app",
+  "contracts": "Contracts",
+  "privacyPolicy": "Privacy policy",
+  "footerParticipate": "Take part",
+  "footerLearn": "Learn",
+  "footerVerify": "Verify",
+  "footerUsersPortal": "Users portal",
+  "projectNote": "A decentralized, open source project maintained by people. No company behind it and no private database."
 }

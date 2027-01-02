@@ -25,5 +25,13 @@
   "connectTitle": "Connecting a wallet",
   "connectLead": "The apps connect through MetaMask. In the browser, with the MetaMask extension, you can add the network in one click; the mobile apps use MetaMask mobile.",
   "metamaskGuide": "Open the MetaMask guide",
-  "metamaskGuideNote": "A community guide on installing MetaMask, creating an account and connecting."
+  "metamaskGuideNote": "A community guide on installing MetaMask, creating an account and connecting.",
+  "downloadAppNav": "Get the app",
+  "contracts": "Contracts",
+  "privacyPolicy": "Privacy policy",
+  "footerParticipate": "Take part",
+  "footerLearn": "Learn",
+  "footerVerify": "Verify",
+  "footerUsersPortal": "Users portal",
+  "projectNote": "A decentralized, open source project maintained by people. No company behind it and no private database."
 }
